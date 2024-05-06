@@ -8,6 +8,12 @@
         min-height: 300px;
     }
 }
+@media(width: 550px){
+    body{
+        width:250px;
+    }
+}
+
 :root{
     --primary: orangered;
 }
